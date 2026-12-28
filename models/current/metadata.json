@@ -1,7 +1,7 @@
 {
-  "version": 1797848115,
-  "model_id": "uplift-conversion-20261221-101515",
-  "trained_at": "2026-12-21T10:15:15+0000",
+  "version": 1798455629,
+  "model_id": "uplift-conversion-20261228-110029",
+  "trained_at": "2026-12-28T11:00:29+0000",
   "n_train": 10375433,
   "n_eval": 3604159,
   "outcome": "conversion",
